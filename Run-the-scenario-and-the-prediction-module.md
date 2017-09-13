@@ -3,4 +3,8 @@
 
 3. Launch the prediction module:
 
-  
+  Download in the same folder:
+* Subscriber.jar
+* 1.1. Ethics Score & Final Answer.xdsl
+* jsmile.dll
+
